@@ -1,0 +1,13 @@
+[project]
+name = "v1-ctt-pypi-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11, <3.13"
+dependencies = [
+    "ct-toolkit",
+    "fastapi>=0.135.1",
+    "openai>=2.28.0",
+    "pytest-cov>=7.1.0",
+    "uvicorn>=0.42.0",
+]
